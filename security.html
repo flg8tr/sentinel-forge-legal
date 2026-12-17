@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Security &amp; Data Residency — Sentinel Forge Co.</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 780px; margin: 48px auto; padding: 0 20px; color: #172B4D; line-height: 1.65; }
+    h1, h2 { color: #091E42; }
+    a { color: #0052CC; }
+    code { background: #F4F5F7; padding: 2px 5px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <p><a href="./index.html">&larr; Trust &amp; Legal Center</a></p>
+  <h1>Security, Architecture &amp; Data Residency</h1>
+  <p><strong>Effective Date:</strong> December 17, 2026</p>
+
+  <h2>Runs on Atlassian Architecture</h2>
+  <ul>
+    <li><strong>Compute:</strong> Atlassian Forge serverless runtime (<code>nodejs24.x</code>).</li>
+    <li><strong>Storage:</strong> Site-isolated Atlassian Forge Hosted Storage (<code>@forge/kvs</code>) with automatic Atlassian Data Residency support.</li>
+    <li><strong>Network Egress:</strong> None. Zero external domains are declared in <code>manifest.yml</code>.</li>
+    <li><strong>Least-Privilege Scopes:</strong> Strictly read-only Jira Cloud scopes (<code>read:jira-work</code>, <code>read:jira-user</code>, <code>read:field:jira</code>, <code>read:field-configuration:jira</code>, <code>read:filter:jira</code>, <code>read:workflow:jira</code>, <code>read:permission-scheme:jira</code>, <code>storage:app</code>).</li>
+  </ul>
+</body>
+</html>

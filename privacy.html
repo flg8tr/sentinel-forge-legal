@@ -8,6 +8,7 @@
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 780px; margin: 48px auto; padding: 0 20px; color: #172B4D; line-height: 1.65; }
     h1, h2 { color: #091E42; }
     a { color: #0052CC; }
+    code { background: #F4F5F7; padding: 2px 5px; border-radius: 4px; }
   </style>
 </head>
 <body>
@@ -19,7 +20,7 @@
   <p>Sentinel Governance &amp; Hygiene Auditor runs exclusively on the Atlassian Forge platform. The application declares zero external network egress permissions in its manifest. Customer Jira Cloud data never leaves Atlassian's cloud infrastructure and is never transmitted to, processed by, or stored on Sentinel Forge Co. servers or third-party AI/analytics providers.</p>
 
   <h2>2. Data Processed &amp; Stored</h2>
-  <p>The application accesses Jira Cloud configuration metadata (custom field definitions, saved JQL filter queries, permission scheme assignments, and aggregate active-seat counts) strictly via read-only Atlassian scopes. Summarized audit reports are stored exclusively inside site-isolated Atlassian Forge Hosted Storage (<code>@forge/kvs</code>). The application does <strong>not</strong> collect or store end-user personal data (PII).</p>
+  <p>The application accesses Jira Cloud configuration metadata (custom field definitions and contexts, saved JQL filter queries and share scopes, project-to-permission-scheme assignments, and anonymous-access flags) strictly via minimal read-only Atlassian scopes (<code>read:jira-work</code>, <code>read:project:jira</code>, <code>read:field:jira</code>, <code>read:field-configuration:jira</code>, <code>read:custom-field-contextual-configuration:jira</code>, <code>read:filter:jira</code>, <code>read:permission-scheme:jira</code>, <code>storage:app</code>). Summarized audit reports are stored exclusively inside site-isolated Atlassian Forge Hosted Storage (<code>@forge/kvs</code>). The application does <strong>not</strong> collect or store end-user personal data (PII).</p>
 
   <h2>3. Data Residency &amp; Retention</h2>
   <p>Because all persistent data resides in Atlassian Forge Hosted Storage, audit snapshots automatically adhere to the customer's Atlassian Data Residency pinning. Uninstalling the app revokes all API access and deletes hosted storage according to Atlassian Forge's standard data lifecycle.</p>

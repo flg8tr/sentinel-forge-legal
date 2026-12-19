@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://flg8tr.github.io/sentinel-forge-legal/sitemap.xml

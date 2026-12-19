@@ -5,7 +5,57 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Sentinel Forge Labs — Jira Cloud Governance, 2026 Limits &amp; Rovo AI Readiness</title>
   <meta name="description" content="Read-only Runs on Atlassian governance for Jira Cloud. Track 2026 enforced configuration limits, audit Rovo AI exposure, and monitor drift with zero external data egress." />
+  <link rel="canonical" href="https://flg8tr.github.io/sentinel-forge-legal/" />
+  <meta property="og:title" content="Sentinel Forge Labs — Jira Cloud Governance, 2026 Limits &amp; Rovo AI Readiness" />
+  <meta property="og:description" content="Read-only Runs on Atlassian governance for Jira Cloud. Track 2026 enforced configuration limits, audit Rovo AI exposure, and monitor drift with zero external data egress." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://flg8tr.github.io/sentinel-forge-legal/" />
   <link rel="stylesheet" href="./styles.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Sentinel Governance, Limits & Rovo Readiness Auditor",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Jira Cloud Governance & Security",
+      "operatingSystem": "Atlassian Cloud (Forge nodejs24.x)",
+      "url": "https://flg8tr.github.io/sentinel-forge-legal/",
+      "description": "Strictly read-only Runs on Atlassian Forge app for tracking Jira Cloud 2026 enforced configuration limits, auditing Rovo AI permission and JQL filter exposure, and monitoring governance drift with zero external egress.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Sentinel Forge Co. (Sentinel Forge Labs)",
+        "url": "https://flg8tr.github.io/sentinel-forge-legal/"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Standard Edition (0–10 users)",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Free for 0–10 Jira Cloud users"
+        },
+        {
+          "@type": "Offer",
+          "name": "Standard Edition (11+ users)",
+          "price": "0.75",
+          "priceCurrency": "USD",
+          "description": "Base rate per user per month"
+        },
+        {
+          "@type": "Offer",
+          "name": "Advanced Edition",
+          "price": "1.05",
+          "priceCurrency": "USD",
+          "description": "Per user per month from user 1 with continuous weekly drift monitoring and RFC-4180 CSV exports"
+        }
+      ],
+      "featureList": [
+        "Tracks 6 of 7 2026 Jira Cloud enforced configuration limits live with strictly read-only scopes",
+        "Rovo AI exposure scan for anonymous permission schemes, global public JQL filters, and org-wide filters",
+        "Zero external network egress and site-isolated @forge/kvs storage with Data Residency support"
+      ]
+    }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -23,9 +73,11 @@
       </a>
       <nav class="nav-links" aria-label="Primary navigation">
         <a class="nav-link active" href="./index.html" aria-current="page">Overview</a>
+        <a class="nav-link" href="./limits-2026.html">Limits Guide</a>
+        <a class="nav-link" href="./rovo-readiness.html">Rovo Readiness</a>
         <a class="nav-link" href="./calculator.html">Risk Calculator</a>
-        <a class="nav-link" href="./cli.html">Open-Source CLI</a>
-        <a class="nav-link" href="./partners.html">Partner Kit</a>
+        <a class="nav-link" href="./cli.html">CLI</a>
+        <a class="nav-link" href="./partners.html">Partners</a>
         <a class="nav-link" href="#trust-center">Trust Center</a>
       </nav>
     </div>
@@ -113,6 +165,22 @@
             <h3>Solution Partner Migration Kit</h3>
             <p class="text-secondary text-sm">Equip discovery teams with zero-write security clearance, Standard-plan cap coverage, NFR sandbox evaluation guidance, and a repeatable pre-/post-migration audit workflow.</p>
             <p class="mt-2"><a href="./partners.html"><strong>View Partner Kit &rarr;</strong></a></p>
+          </article>
+        </div>
+
+        <div class="grid-2 mt-2">
+          <article class="card card-interactive">
+            <span class="badge badge-amber mb-1">SEO Guide &middot; Interactive Checklist</span>
+            <h3>2026 Jira Cloud Enforced Limits Guide</h3>
+            <p class="text-secondary text-sm">Reference all 7 March &amp; September 2026 caps (50 grants, 150 work types, 700 fields, 15,000 releases, 10,000 components, 20,000 options, 100 priorities) with a browser-local remediation checklist.</p>
+            <p class="mt-2"><a href="./limits-2026.html"><strong>Read 2026 Limits Guide &rarr;</strong></a></p>
+          </article>
+
+          <article class="card card-interactive">
+            <span class="badge badge-red mb-1">AI Security &middot; Sign-Off Checklist</span>
+            <h3>Atlassian Rovo AI Readiness Guide</h3>
+            <p class="text-secondary text-sm">Close anonymous <code>Anyone</code> permission schemes, globally public JQL filters, and org-wide shared filters before turning on Rovo AI &mdash; complete with a printable Markdown sign-off checklist.</p>
+            <p class="mt-2"><a href="./rovo-readiness.html"><strong>Read Rovo Readiness Guide &rarr;</strong></a></p>
           </article>
         </div>
       </div>
@@ -273,8 +341,10 @@
           </p>
         </div>
         <div>
-          <div class="footer-heading">Tools &amp; Resources</div>
+          <div class="footer-heading">Tools &amp; Guides</div>
           <ul class="footer-links">
+            <li><a href="./limits-2026.html">2026 Enforced Limits Guide</a></li>
+            <li><a href="./rovo-readiness.html">Rovo AI Readiness Guide</a></li>
             <li><a href="./calculator.html">2026 Limits &amp; Rovo Risk Calculator</a></li>
             <li><a href="./cli.html">Open-Source <code>sentinel-jira-check</code> CLI</a></li>
             <li><a href="./partners.html">Solution Partner Migration Kit</a></li>

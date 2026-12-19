@@ -3,35 +3,299 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Sentinel Forge Co. — Trust & Legal Center</title>
-  <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 780px; margin: 48px auto; padding: 0 20px; color: #172B4D; line-height: 1.6; }
-    h1, h2 { color: #091E42; }
-    .card { border: 1px solid #DFE1E6; border-radius: 8px; padding: 20px 24px; margin: 16px 0; background: #FAFBFC; }
-    a { color: #0052CC; text-decoration: none; font-weight: 600; }
-    a:hover { text-decoration: underline; }
-    .badge { display: inline-block; background: #E9F2FF; color: #0052CC; padding: 3px 10px; border-radius: 12px; font-size: 13px; font-weight: 600; }
-  </style>
+  <title>Sentinel Forge Labs — Jira Cloud Governance, 2026 Limits &amp; Rovo AI Readiness</title>
+  <meta name="description" content="Read-only Runs on Atlassian governance for Jira Cloud. Track 2026 enforced configuration limits, audit Rovo AI exposure, and monitor drift with zero external data egress." />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <span class="badge">Runs on Atlassian · Zero External Egress</span>
-  <h1>Sentinel Forge Co. — Trust &amp; Legal Center</h1>
-  <p>Official legal, privacy, and security documentation for <strong>Sentinel Governance &amp; Hygiene Auditor</strong> and other Atlassian Forge applications published by Sentinel Forge Co.</p>
-  <div class="card">
-    <ul>
-      <li><a href="./privacy.html">Privacy Policy</a></li>
-      <li><a href="./terms.html">Terms of Service (EULA)</a></li>
-      <li><a href="./security.html">Security, Architecture &amp; Data Residency</a></li>
-      <li><a href="./sla.html">Service Level Agreement (SLA) &amp; Support Policy</a></li>
-    </ul>
-  </div>
-  <div class="card">
-    <h2>Growth Tools &amp; Solution Partner Resources</h2>
-    <ul>
-      <li><a href="./partners.html">Atlassian Solution Partner &mdash; Migration &amp; Rovo Readiness Kit</a></li>
-      <li><a href="./cli.html">Open-Source <code>sentinel-jira-check</code> CLI &amp; 2026 Jira Cloud Limits Reference</a></li>
-    </ul>
-  </div>
-  <p>Last updated: December 17, 2026</p>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="./index.html" aria-label="Sentinel Forge Labs Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L4 5.5v5.5c0 5.1 3.4 9.7 8 11 4.6-1.3 8-5.9 8-11V5.5L12 2z" />
+            <path d="M9 12l2 2 4-4" />
+          </svg>
+        </span>
+        <span>Sentinel Forge Labs</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="nav-link active" href="./index.html" aria-current="page">Overview</a>
+        <a class="nav-link" href="./calculator.html">Risk Calculator</a>
+        <a class="nav-link" href="./cli.html">Open-Source CLI</a>
+        <a class="nav-link" href="./partners.html">Partner Kit</a>
+        <a class="nav-link" href="#trust-center">Trust Center</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-eyebrow">
+          <span class="badge badge-brand">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+              <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+            </svg>
+            Runs on Atlassian · Zero External Egress
+          </span>
+        </div>
+
+        <h1>Read-Only Jira Cloud Governance, 2026 Enforced Limits &amp; Rovo AI Readiness</h1>
+        <p class="hero-lead">
+          Audit 2026 Atlassian configuration caps, detect anonymous permission schemes and over-shared JQL filters before turning on Rovo AI, and track drift natively inside Atlassian Forge &mdash; with zero write scopes and zero customer data leaving Atlassian infrastructure.
+        </p>
+
+        <div class="btn-group">
+          <a class="btn btn-primary" href="./calculator.html">
+            Launch 2026 Limits &amp; Rovo Risk Calculator
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="btn btn-secondary" href="./cli.html">Free Open-Source CLI</a>
+          <a class="btn btn-secondary" href="./partners.html">Solution Partner Migration Kit</a>
+          <a class="btn btn-subtle" href="https://github.com/flg8tr/sentinel-jira-check" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+        </div>
+
+        <div class="hero-meta">
+          <span class="hero-meta-item">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+            0 external domains in <code>manifest.yml</code>
+          </span>
+          <span class="hero-meta-item">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M12 6v6l4 2" />
+            </svg>
+            Works on Jira Cloud Standard, Premium &amp; Enterprise
+          </span>
+          <span class="hero-meta-item">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
+            Free for 0&ndash;10 users (Standard Edition)
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow-label">Self-Serve Tools &amp; Resources</span>
+          <h2>Start assessing your Jira Cloud readiness in under 60 seconds</h2>
+          <p>No sign-up wall, no analytics scripts, and no external telemetry. Choose the workflow that matches your team.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card card-interactive">
+            <span class="badge badge-brand mb-1">100% Browser-Local</span>
+            <h3>2026 Limits &amp; Rovo Risk Calculator</h3>
+            <p class="text-secondary text-sm">Model your custom fields, work types, permission grants, and shared JQL filters against March &amp; September 2026 caps. Export a paste-ready Markdown readiness brief instantly.</p>
+            <p class="mt-2"><a href="./calculator.html"><strong>Open Risk Calculator &rarr;</strong></a></p>
+          </article>
+
+          <article class="card card-interactive">
+            <span class="badge badge-green mb-1">Open Source · Read-Only</span>
+            <h3><code>sentinel-jira-check</code> CLI</h3>
+            <p class="text-secondary text-sm">Run a 10-second local health check directly from GitHub or via <code>npx</code>. Verify 2026 enforced configuration caps and Rovo AI exposure with zero data sent to Sentinel Forge servers.</p>
+            <p class="mt-2">
+              <a href="./cli.html"><strong>CLI Docs &amp; Limits Table &rarr;</strong></a>
+            </p>
+          </article>
+
+          <article class="card card-interactive">
+            <span class="badge badge-neutral mb-1">DC &rarr; Cloud 2026–2029</span>
+            <h3>Solution Partner Migration Kit</h3>
+            <p class="text-secondary text-sm">Equip discovery teams with zero-write security clearance, Standard-plan cap coverage, NFR sandbox evaluation guidance, and a repeatable pre-/post-migration audit workflow.</p>
+            <p class="mt-2"><a href="./partners.html"><strong>View Partner Kit &rarr;</strong></a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="pricing">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow-label">Transparent Dual-Edition Pricing</span>
+          <h2>Simple per-seat licensing on Atlassian Marketplace</h2>
+          <p>Start free in sandboxes and small teams. All editions run natively inside Atlassian Forge with zero external egress and automatic Data Residency alignment.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+              <h3>Standard Edition</h3>
+              <span class="badge badge-green">Free 0&ndash;10 Users</span>
+            </div>
+            <div class="pricing-price">
+              <span class="pricing-amount">$0.75</span>
+              <span class="pricing-unit">/ user / month base</span>
+            </div>
+            <p class="pricing-sub">Free for 0&ndash;10 Jira Cloud users &middot; Base rate for 11+ seats</p>
+            <ul class="check-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>2026 Enforced Limits Tracking</strong> even on Jira Cloud Standard plans where Site Optimizer is unavailable.</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Rovo AI Exposure Scan</strong> covering anonymous permission schemes, global public filters, and org-wide filters.</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Strictly Read-Only Forge App</strong> with zero write scopes and zero third-party network egress.</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="card card-highlight">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+              <h3>Advanced Edition</h3>
+              <span class="badge badge-brand">Continuous Governance</span>
+            </div>
+            <div class="pricing-price">
+              <span class="pricing-amount">$1.05</span>
+              <span class="pricing-unit">/ user / month from user 1</span>
+            </div>
+            <p class="pricing-sub">Built for growing enterprises, audits &amp; post-migration guardrails</p>
+            <ul class="check-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Everything in Standard</strong> with continuous weekly governance drift monitoring natively inside Jira Cloud.</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>RFC-4180 CSV Change-Control Exports</strong> for compliance sign-off and post-migration remediation logs.</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span><strong>Multi-Wave Limit Proximity Monitoring</strong> across custom fields, work types, grants, options, releases, and components.</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="text-secondary text-sm mt-2">
+          Estimate your monthly cost and audit hours saved using the <a href="./calculator.html"><strong>2026 Limits &amp; Rovo Risk Calculator</strong></a>, or review billing directly on the <a href="https://marketplace.atlassian.com/" target="_blank" rel="noopener noreferrer">Atlassian Marketplace</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow-label">Zero-Egress Architecture</span>
+          <h2>Engineered to clear security review on the first pass</h2>
+          <p>Sentinel Governance, Limits &amp; Rovo Readiness Auditor runs exclusively inside Atlassian's Forge runtime with least-privilege read-only scopes.</p>
+        </div>
+
+        <div class="grid-4">
+          <div class="stat-tile">
+            <div class="stat-label">Runtime</div>
+            <div class="stat-value" style="font-size:1.2rem;">Forge <code>nodejs24.x</code></div>
+            <div class="stat-note">Serverless inside Atlassian Cloud</div>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-label">Storage</div>
+            <div class="stat-value" style="font-size:1.2rem;"><code>@forge/kvs</code></div>
+            <div class="stat-note">Site-isolated + Data Residency</div>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-label">External Egress</div>
+            <div class="stat-value" style="font-size:1.2rem;">0 Domains</div>
+            <div class="stat-note">No outbound calls in manifest</div>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-label">Write Scopes</div>
+            <div class="stat-value" style="font-size:1.2rem;">None</div>
+            <div class="stat-note">8 strictly read-only Jira scopes</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="trust-center" style="padding-top: 8px;">
+      <div class="container">
+        <div class="card">
+          <span class="eyebrow-label">Legal &amp; Trust Center</span>
+          <h2>Official Atlassian Marketplace Documentation</h2>
+          <p class="text-secondary text-sm">
+            Official legal, privacy, security, and support documentation for <strong>Sentinel Governance &amp; Hygiene Auditor</strong> and other Atlassian Forge applications published by Sentinel Forge Co. (Sentinel Forge Labs).
+          </p>
+
+          <div class="trust-grid">
+            <a class="trust-link" href="./privacy.html">
+              <span>
+                Privacy Policy
+                <small>Zero egress, data processed &amp; retention</small>
+              </span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a class="trust-link" href="./terms.html">
+              <span>
+                Terms of Service (EULA)
+                <small>Licensing, acceptable use &amp; Marketplace terms</small>
+              </span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a class="trust-link" href="./security.html">
+              <span>
+                Security, Architecture &amp; Data Residency
+                <small>Forge runtime, <code>@forge/kvs</code> &amp; read-only scopes</small>
+              </span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a class="trust-link" href="./sla.html">
+              <span>
+                Service Level Agreement (SLA) &amp; Support Policy
+                <small>Response windows &amp; maintenance commitments</small>
+              </span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-heading">Sentinel Forge Labs</div>
+          <p class="text-sm text-secondary" style="max-width:340px;">
+            Read-only Jira Cloud governance, 2026 enforced configuration limit monitoring, and Rovo AI exposure auditing. Built natively on Atlassian Forge with zero external egress.
+          </p>
+        </div>
+        <div>
+          <div class="footer-heading">Tools &amp; Resources</div>
+          <ul class="footer-links">
+            <li><a href="./calculator.html">2026 Limits &amp; Rovo Risk Calculator</a></li>
+            <li><a href="./cli.html">Open-Source <code>sentinel-jira-check</code> CLI</a></li>
+            <li><a href="./partners.html">Solution Partner Migration Kit</a></li>
+            <li><a href="https://github.com/flg8tr/sentinel-jira-check" target="_blank" rel="noopener noreferrer">GitHub: sentinel-jira-check</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-heading">Legal &amp; Trust</div>
+          <ul class="footer-links">
+            <li><a href="./privacy.html">Privacy Policy</a></li>
+            <li><a href="./terms.html">Terms of Service (EULA)</a></li>
+            <li><a href="./security.html">Security &amp; Data Residency</a></li>
+            <li><a href="./sla.html">SLA &amp; Support Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Published by Sentinel Forge Co. (Sentinel Forge Labs) &middot; Zero cookies, zero analytics, zero tracking.</span>
+        <span>Last updated: December 19, 2026</span>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

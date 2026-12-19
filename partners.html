@@ -3,41 +3,155 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Atlassian Solution Partner Migration Kit — Sentinel Forge Co.</title>
-  <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 780px; margin: 48px auto; padding: 0 20px; color: #172B4D; line-height: 1.65; }
-    h1, h2 { color: #091E42; }
-    a { color: #0052CC; }
-    code, pre { background: #F4F5F7; padding: 2px 6px; border-radius: 4px; }
-    pre { padding: 12px; overflow-x: auto; }
-    .card { border: 1px solid #DFE1E6; border-radius: 8px; padding: 16px 20px; margin: 16px 0; background: #FAFBFC; }
-  </style>
+  <title>Atlassian Solution Partner Migration Kit — Sentinel Forge Labs</title>
+  <meta name="description" content="Self-serve Data Center to Cloud migration and Rovo AI readiness kit for Atlassian Solution Partners. Strictly read-only Runs on Atlassian architecture." />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <p><a href="./index.html">&larr; Trust &amp; Legal Center</a></p>
-  <h1>Atlassian Solution Partner — Migration &amp; Rovo Readiness Kit</h1>
-  <p><strong>Publisher:</strong> Sentinel Forge Co. · <strong>Architecture:</strong> Strictly Read-Only <em>Runs on Atlassian</em> (Zero External Egress)</p>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <div class="card">
-    <h2>1. Built for 2026–2029 Data Center &rarr; Cloud Migrations &amp; Rovo Rollouts</h2>
-    <p>With Jira Cloud enforcing strict configuration caps (<strong>700 custom fields/space</strong>, <strong>150 work types/space</strong>, <strong>50 grants/permission</strong>, and <strong>90-day post-migration remediation windows</strong>) and Atlassian Data Center reaching End-of-Life on <strong>March 28, 2029</strong>, clients need immediate read-only visibility without triggering months of external vendor security reviews.</p>
-  </div>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="./index.html" aria-label="Sentinel Forge Labs Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L4 5.5v5.5c0 5.1 3.4 9.7 8 11 4.6-1.3 8-5.9 8-11V5.5L12 2z" />
+            <path d="M9 12l2 2 4-4" />
+          </svg>
+        </span>
+        <span>Sentinel Forge Labs</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="nav-link" href="./index.html">Overview</a>
+        <a class="nav-link" href="./calculator.html">Risk Calculator</a>
+        <a class="nav-link" href="./cli.html">Open-Source CLI</a>
+        <a class="nav-link active" href="./partners.html" aria-current="page">Partner Kit</a>
+        <a class="nav-link" href="./index.html#trust-center">Trust Center</a>
+      </nav>
+    </div>
+  </header>
 
-  <h2>2. What Solution Partners Get (Self-Serve)</h2>
-  <ul>
-    <li><strong>Zero-Write Security Clearance:</strong> No destructive <code>manage:jira</code> write scopes and zero third-party data egress &mdash; all compute and storage run strictly inside Atlassian Forge.</li>
-    <li><strong>Standard Jira Cloud Coverage:</strong> Tracks 2026 Enforced Data Limits even on <strong>Jira Cloud Standard</strong> plans where Atlassian Site Optimizer is unavailable.</li>
-    <li><strong>Rovo AI Exposure Check:</strong> Surfaces <code>Anyone</code> anonymous permission schemes, globally public JQL filters, and org-wide shared filters before clients turn on Atlassian Rovo AI search.</li>
-    <li><strong>Open-Source Pre-Flight CLI:</strong> Run <a href="./cli.html"><code>sentinel-jira-check</code></a> during discovery engagements and export Markdown readiness briefs in seconds.</li>
-    <li><strong>NFR Sandbox &amp; Native Marketplace Reseller Discounts:</strong> Partner reseller billing and Not-For-Resale evaluation licenses work directly through Atlassian Marketplace Partner Portal with zero manual contracting.</li>
-  </ul>
+  <main id="main-content">
+    <section class="hero hero-compact">
+      <div class="container">
+        <div class="hero-eyebrow">
+          <span class="badge badge-brand">Strictly Read-Only · Runs on Atlassian · Zero External Egress</span>
+        </div>
+        <h1>Atlassian Solution Partner &mdash; Migration &amp; Rovo Readiness Kit</h1>
+        <p class="hero-lead">
+          Published by <strong>Sentinel Forge Co. (Sentinel Forge Labs)</strong>. Accelerate 2026&ndash;2029 Data Center &rarr; Cloud migrations and Rovo AI rollouts with instant read-only visibility that clears client security review without months of vendor procurement.
+        </p>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="./calculator.html">Launch 2026 Limits &amp; Rovo Risk Calculator &rarr;</a>
+          <a class="btn btn-secondary" href="./cli.html">Open-Source CLI Docs</a>
+          <a class="btn btn-subtle" href="https://github.com/flg8tr/sentinel-jira-check" target="_blank" rel="noopener noreferrer">GitHub: sentinel-jira-check &nearr;</a>
+        </div>
+      </div>
+    </section>
 
-  <h2>3. Recommended Client Audit Workflow</h2>
-  <ol>
-    <li><strong>Pre-Migration / Discovery:</strong> Run <code>npx sentinel-jira-check --markdown</code> against the client's staging or target Jira Cloud site to document field bloat, anonymous schemes, and 2026 limit proximity.</li>
-    <li><strong>Post-Migration Continuous Guard:</strong> Install <strong>Sentinel Governance, Limits &amp; Rovo Readiness Auditor</strong> (Free for 0&ndash;10 users in sandbox environments; Standard $0.75/u/mo base; Advanced $1.05/u/mo) to track weekly drift and generate RFC-4180 CSV change-control reports.</li>
-  </ol>
+    <section class="section" style="padding-top: 32px;">
+      <div class="container container-narrow">
+        <div class="card mb-3">
+          <h2>1. Built for 2026&ndash;2029 Data Center &rarr; Cloud Migrations &amp; Rovo Rollouts</h2>
+          <p class="text-secondary mt-1">
+            With Jira Cloud enforcing strict configuration caps (<strong>700 custom fields/space</strong>, <strong>150 work types/space</strong>, <strong>50 grants/permission</strong>, and <strong>90-day post-migration remediation windows</strong>) and Atlassian Data Center reaching End-of-Life on <strong>March 28, 2029</strong>, clients need immediate read-only visibility without triggering months of external vendor security reviews.
+          </p>
+        </div>
 
-  <p>Need Partner NFR assistance or white-label migration documentation? Reach out via the support contact on our <a href="https://marketplace.atlassian.com/">Atlassian Marketplace vendor profile</a>.</p>
+        <h2 class="mb-2">2. What Solution Partners Get (Self-Serve)</h2>
+        <div class="grid-2 mb-3">
+          <div class="card">
+            <h3>Zero-Write Security Clearance</h3>
+            <p class="text-secondary text-sm">No destructive <code>manage:jira</code> write scopes and zero third-party data egress &mdash; all compute and storage run strictly inside Atlassian Forge. Review our <a href="./security.html">Security &amp; Data Residency</a> page anytime.</p>
+          </div>
+          <div class="card">
+            <h3>Standard Jira Cloud Coverage</h3>
+            <p class="text-secondary text-sm">Tracks 2026 Enforced Data Limits even on <strong>Jira Cloud Standard</strong> plans where Atlassian Site Optimizer is unavailable.</p>
+          </div>
+          <div class="card">
+            <h3>Rovo AI Exposure Check</h3>
+            <p class="text-secondary text-sm">Surfaces <code>Anyone</code> anonymous permission schemes, globally public JQL filters, and org-wide shared filters before clients turn on Atlassian Rovo AI search.</p>
+          </div>
+          <div class="card">
+            <h3>NFR Sandbox &amp; Reseller Discounts</h3>
+            <p class="text-secondary text-sm">Partner reseller billing and Not-For-Resale evaluation licenses work directly through Atlassian Marketplace Partner Portal with zero manual contracting.</p>
+          </div>
+        </div>
+
+        <div class="callout mb-3">
+          <strong>Self-Serve Discovery Tools:</strong> Scope client exposure instantly in the <a href="./calculator.html"><strong>2026 Limits &amp; Rovo Risk Calculator</strong></a> or clone the open-source <a href="https://github.com/flg8tr/sentinel-jira-check" target="_blank" rel="noopener noreferrer"><code>sentinel-jira-check</code> repository</a> (<a href="./cli.html">CLI quickstart &rarr;</a>) to export Markdown readiness briefs in seconds.
+        </div>
+
+        <h2 class="mb-2">3. Recommended Client Audit Workflow</h2>
+        <ol class="step-list mb-3">
+          <li>
+            <div>
+              <strong>Discovery Scoping (Zero Credentials):</strong>
+              <p class="text-secondary text-sm mt-1">Plug rough configuration counts from client workshops into the <a href="./calculator.html">2026 Limits &amp; Rovo Risk Calculator</a> and copy the generated Markdown Readiness Summary directly into your statement of work or migration briefing.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>Pre-Migration / Technical Pre-Flight:</strong>
+              <p class="text-secondary text-sm mt-1">Run <code>npx sentinel-jira-check --markdown</code> (or run directly from <a href="https://github.com/flg8tr/sentinel-jira-check" target="_blank" rel="noopener noreferrer">GitHub</a>) against the client&rsquo;s staging or target Jira Cloud site to document field bloat, anonymous schemes, and 2026 limit proximity.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>Post-Migration Continuous Guard:</strong>
+              <p class="text-secondary text-sm mt-1">Install <strong>Sentinel Governance, Limits &amp; Rovo Readiness Auditor</strong> (Free for 0&ndash;10 users in sandbox environments; Standard $0.75/u/mo base; Advanced $1.05/u/mo from user 1) to track weekly drift and generate RFC-4180 CSV change-control reports.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="card card-muted">
+          <h3>Partner NFR &amp; Marketplace Support</h3>
+          <p class="text-secondary text-sm mt-1">
+            Need Partner NFR assistance or white-label migration documentation? Reach out via the support contact on our <a href="https://marketplace.atlassian.com/" target="_blank" rel="noopener noreferrer">Atlassian Marketplace vendor profile</a>.
+          </p>
+          <div class="btn-group mt-2">
+            <a class="btn btn-primary btn-sm" href="./calculator.html">Open Risk Calculator</a>
+            <a class="btn btn-secondary btn-sm" href="./cli.html">CLI &amp; 2026 Limits Reference</a>
+            <a class="btn btn-subtle btn-sm" href="./index.html#trust-center">Trust &amp; Legal Center</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-heading">Sentinel Forge Labs</div>
+          <p class="text-sm text-secondary" style="max-width:340px;">
+            Read-only Jira Cloud governance, 2026 enforced configuration limit monitoring, and Rovo AI exposure auditing.
+          </p>
+        </div>
+        <div>
+          <div class="footer-heading">Tools &amp; Resources</div>
+          <ul class="footer-links">
+            <li><a href="./index.html">Homepage &amp; Overview</a></li>
+            <li><a href="./calculator.html">2026 Limits &amp; Rovo Risk Calculator</a></li>
+            <li><a href="./cli.html">Open-Source <code>sentinel-jira-check</code> CLI</a></li>
+            <li><a href="https://github.com/flg8tr/sentinel-jira-check" target="_blank" rel="noopener noreferrer">GitHub: sentinel-jira-check</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-heading">Legal &amp; Trust</div>
+          <ul class="footer-links">
+            <li><a href="./privacy.html">Privacy Policy</a></li>
+            <li><a href="./terms.html">Terms of Service (EULA)</a></li>
+            <li><a href="./security.html">Security &amp; Data Residency</a></li>
+            <li><a href="./sla.html">SLA &amp; Support Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Published by Sentinel Forge Co. (Sentinel Forge Labs) &middot; Zero external CDNs or tracking.</span>
+        <span>Last updated: December 19, 2026</span>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
